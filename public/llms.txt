@@ -1,0 +1,35 @@
+# Need-Centric Consultancy
+
+> Need-Centric Consultancy is a digital growth and brand visibility consultancy. It helps organizations find the digital opportunities they are missing, strengthen their online presence and build strategies for sustainable growth.
+
+Need-Centric Consultancy works with organizations internationally, including Nigeria, Africa, Europe, North America and Asia. Founder and Lead Consultant: Adeshile Adeolu Odunuga. The home page offers a free, automated Website Quick Assessment (https://needcentricconsultancy.org/website-check), an initial health check of how findable, credible, fast and trustworthy a website is. Paid assessments, proposals and consultations are available on request. Contact: hello@needcentricconsultancy.org.
+
+## Main pages
+- [Home](https://needcentricconsultancy.org/): Overview, the free Website Quick Assessment and client success stories (illustrative scenarios).
+- [Services](https://needcentricconsultancy.org/services): Search & Website Visibility; Brand Visibility & Positioning; Digital Growth Strategy; Business Opportunity Assessment; Performance & Conversion Optimisation.
+- [Our Approach](https://needcentricconsultancy.org/approach): A six-stage consultancy method: Discovery, Assessment, Opportunity Identification, Strategic Recommendations, Implementation Support, Performance Review.
+- [Industries](https://needcentricconsultancy.org/industries): How digital visibility benefits 17 sectors, including Real Estate, Hospitality & Tourism, Healthcare, Education, Financial Services, Manufacturing.
+- [About](https://needcentricconsultancy.org/about): The founder, Need-Centric AI (our automated analysis layer) and the philosophy behind the work.
+- [Insights](https://needcentricconsultancy.org/insights): Practical articles on digital growth.
+- [Contact](https://needcentricconsultancy.org/contact): Request an assessment, a proposal or a consultation.
+
+## Services
+- [Search & Website Visibility](https://needcentricconsultancy.org/services): When your market goes looking, are you the answer? Demand for what you offer already exists. We find out whether it reaches you or your competitor, and why.
+- [Brand Visibility & Positioning](https://needcentricconsultancy.org/services): Do the right people recognise, remember and trust you? Visibility without a clear position is noise. We examine how you are perceived and where you can credibly stand apart.
+- [Digital Growth Strategy](https://needcentricconsultancy.org/services): Where should your next unit of effort go? We replace scattered activity with a research-led strategy tied to your commercial objectives.
+- [Business Opportunity Assessment](https://needcentricconsultancy.org/services): What is your organization missing that you cannot yet see? Our distinguishing service. A structured study of your digital footprint against your market, built to surface what internal teams are too close to notice.
+- [Performance & Conversion Optimisation](https://needcentricconsultancy.org/services): Why do interested visitors leave without enquiring? Attention only matters when it converts. We examine the journey from first visit to first conversation.
+
+## Insights
+- [Why businesses struggle with online visibility](https://needcentricconsultancy.org/insights/why-businesses-struggle-with-online-visibility): Many good businesses are hard to find online. Learn the common causes of weak visibility and how to diagnose which ones are holding your business back.
+- [How organizations can improve their Google search presence](https://needcentricconsultancy.org/insights/improve-google-search-presence): Practical foundations for improving how your organization appears in Google search, built on lasting fundamentals rather than shortcuts or quick tricks.
+- [Brand visibility and customer acquisition](https://needcentricconsultancy.org/insights/brand-visibility-and-customer-acquisition): How being recognized online shapes who enquires: why brand visibility comes before customer acquisition and how to become easier for customers to choose.
+- [How competitor analysis reveals business opportunities](https://needcentricconsultancy.org/insights/competitor-analysis-reveals-opportunities): How reading your competitors’ digital moves reveals gaps in the market, and how to turn those gaps into opportunities your business can pursue.
+- [Why a website should be more than an online brochure](https://needcentricconsultancy.org/insights/website-more-than-a-brochure): Why a website should be more than an online brochure, and how to design one that works toward your commercial goals instead of just describing your business.
+- [How businesses lose customers through poor digital experiences](https://needcentricconsultancy.org/insights/losing-customers-through-poor-digital-experience): Friction points that quietly cost enquiries: how poor digital experiences make businesses lose customers, and how to spot and remove them.
+- [The importance of digital positioning in competitive markets](https://needcentricconsultancy.org/insights/digital-positioning-in-competitive-markets): Why clear digital positioning matters before you do more marketing, and how standing for something specific helps you stand out in a competitive market.
+
+## Optional
+- [Privacy Policy](https://needcentricconsultancy.org/privacy)
+- [Terms & Condition](https://needcentricconsultancy.org/terms)
+- [Full text of this site for AI tools](https://needcentricconsultancy.org/llms-full.txt)
