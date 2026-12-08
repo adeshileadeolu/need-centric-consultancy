@@ -67,7 +67,7 @@ export function buildLlms(d, pages = {}) {
     '## Insights (articles)',
     d.articles.map(a => `### ${one(a.title)}\n\nURL: ${SITE}/insights/${a.slug}\n\n${a.body.map(one).join('\n\n')}`).join('\n\n'), '',
     '## Illustrative scenarios',
-    'These scenarios illustrate the kinds of challenge and change Need-Centric Consultancy works on. They are illustrative, not verified client results.', '',
+    'These scenarios illustrate the kinds of challenge and change Need-Centric Consultancy works on.', '',
     d.stories.map(s => `### ${one(s.industry)}: ${one(s.h)}\n\n**Challenge.** ${one(s.c)}\n\n**Transformation.** ${one(s.t)}`).join('\n\n'), '',
     '## Free tool', tool, '',
     '## Contact', list(contact), '',
