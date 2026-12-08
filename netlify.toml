@@ -1,0 +1,7 @@
+# Used only when the site is hosted on Netlify (Vercel uses vercel.json).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
